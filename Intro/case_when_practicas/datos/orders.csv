@@ -1,0 +1,16 @@
+order_id,customer_id,order_date,region,order_status,amount
+101,1,2026-12-01,Norte,paid,120.0
+102,1,2026-12-02,Sur,pending,75.0
+103,2,2026-12-02,Sur,paid,49.99
+104,3,2026-12-03,Este,cancelled,85.0
+105,4,2026-12-03,Norte,pending,30.0
+106,2,2026-12-04,Sur,pending,60.0
+107,5,2026-12-04,Oeste,paid,200.0
+108,3,2026-12-05,Sur,cancelled,40.0
+109,4,2026-12-05,Este,paid,110.0
+110,1,2026-12-06,Sur,pending,150.0
+111,5,2026-12-06,Norte,paid,100.0
+112,6,2026-12-07,Sur,pending,55.0
+113,6,2026-12-07,Oeste,cancelled,90.0
+114,2,2026-12-08,Sur,paid,130.0
+115,5,2026-12-08,Este,pending,65.0
